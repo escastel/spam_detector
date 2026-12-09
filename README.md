@@ -13,6 +13,7 @@ Clasificador binario que distingue entre **spam** y **ham** (correo legítimo) a
 | Archivo | Descripción |
 |---|---|
 | `EjercicioSpam.ipynb` | Cuaderno de Jupyter con todo el proyecto: obtención y exploración de los datos, preparación del texto, entrenamiento, evaluación y conclusiones |
+| `Presentación en Canva` | Presentación con el problema, el dataset, inspección de datos, exploración, preparación de datos, vectorización, resultados, matriz de confusión, equivocaciones, descubrimientos y conclusiones |
 | `README.md` | Este documento |
 
 Los datos no están incluidos en el repositorio: el propio cuaderno los descarga desde la web oficial de Apache SpamAssassin.
