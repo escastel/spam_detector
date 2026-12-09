@@ -1,4 +1,4 @@
-# Detección de spam en correos electrónicos
+# Detección de spam en correos electrónicos [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/escastel/spam_detector/blob/main/EjercicioSpam.ipynb)
 
 Clasificador binario que distingue entre **spam** y **ham** (correo legítimo) a partir del asunto y el cuerpo de correos electrónicos reales, usando técnicas de procesamiento de texto y modelos de *machine learning* de scikit-learn.
 
