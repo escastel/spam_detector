@@ -2,7 +2,8 @@
 
 Clasificador binario que distingue entre **spam** y **ham** (correo legítimo) a partir del asunto y el cuerpo de correos electrónicos reales, usando técnicas de procesamiento de texto y modelos de *machine learning* de scikit-learn.
 
-**Autoras:** Gloria Sánchez Ramírez y Ester Castellano Ríos
+[![Gloria](https://img.shields.io/badge/GitHub-Gloria_Sánchez-181717?logo=github)](https://github.com/GloriaNSR)
+[![Ester](https://img.shields.io/badge/GitHub-Ester_Castellano-181717?logo=github)](https://github.com/escastel)
 
 ---
 
