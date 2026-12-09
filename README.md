@@ -74,3 +74,29 @@ El cuaderno descarga y descomprime los datos automáticamente. Todas las librer�
 - El corpus es de **2002-2005** y está solo en **inglés**. En la prueba con correos actuales, el modelo no detectó un phishing bancario, cuyo vocabulario no existía en el spam de la época.
 - Hay pocos correos de **hard_ham** (250), justo los más difíciles.
 - El modelo ha aprendido algunas **particularidades del corpus**, como las marcas de las listas de correo por las que se recogieron los mensajes, que no servirían con correos reales.
+
+## Bibliografía
+ 
+**Dataset**
+ 
+- Apache SpamAssassin, corpus público: https://spamassassin.apache.org/old/publiccorpus/
+- Descripción del corpus (readme): https://spamassassin.apache.org/old/publiccorpus/readme.html
+ 
+**Documentación**
+ 
+- Python, módulo `email`: https://docs.python.org/3/library/email.html
+- Python, módulo `re`: https://docs.python.org/3/library/re.html
+- Python, módulo `html`: https://docs.python.org/3/library/html.html
+- pandas: https://pandas.pydata.org/docs/
+- Matplotlib: https://matplotlib.org/stable/
+- scikit-learn, extracción de características de texto: https://scikit-learn.org/stable/modules/feature_extraction.html#text-feature-extraction
+- scikit-learn, `train_test_split`: https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.train_test_split.html
+- scikit-learn, validación cruzada: https://scikit-learn.org/stable/modules/cross_validation.html
+- scikit-learn, `Pipeline`: https://scikit-learn.org/stable/modules/generated/sklearn.pipeline.make_pipeline.html
+- scikit-learn, Naive Bayes: https://scikit-learn.org/stable/modules/naive_bayes.html
+ 
+**Material de clase**
+ 
+- *Clasificación. Parte I - Clasificación binaria*
+- *Clasificación. Parte II - Clasificación multiclase*
+ 
